@@ -1,0 +1,17 @@
+<h1><%= @list.title %> </h1>
+<%#=link_to "Back", lists_path%>
+<%= button_to "Back", lists_path, method: :get %>
+
+<br/>
+<ul>
+    <% @list.body_items.each do |item| %>
+    <li><%= item%></li>
+    <%end%>
+</ul>
+<br/><br/>
+
+
+<%= button_to 'Update', edit_list_path(@list), method: :get %>
+<br/>
+
+<%= button_to 'Remove', list_path(@list), method: :delete, data: { confirm: 'Confirm Delete!' } %>

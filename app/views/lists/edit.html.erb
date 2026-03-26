@@ -1,0 +1,11 @@
+<h1>Update List</h1>
+<%= button_to "Back", list_path(@list), method: :get %>
+<br/><br>
+
+<%= form_with model: @list do |form| %>
+    <%= form.text_field :title, required: true, placeholder: "title" %>
+    <br/><br/>
+    <%= form.text_area :body, required: true, placeholder: "body" %>
+    <br><br>
+    <%= form.submit %>
+<% end %>

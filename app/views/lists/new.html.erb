@@ -1,0 +1,15 @@
+<h1>Create a List</h1>
+<%= button_to "Back", lists_path, method: :get %>
+<br/>
+<br/>
+
+<%= form_with model: @list do |form| %>
+    <%= form.label :Title %>
+    <%= form.text_field :title, required: true, placeholder: "title" %>
+    <br/><br/>
+    <%= form.label :Body %>
+    <br/>
+    <%= form.text_area :body, required: true, placeholder: "body", :rows => "5", :cols => "25" %>
+    <br/><br/>
+    <%= form.submit %>
+<% end %>

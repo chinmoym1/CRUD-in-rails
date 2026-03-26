@@ -1,0 +1,94 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore environment files.
+/.env*
+!.env.example
+
+# Ignore logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles.
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# Ignore storage (Active Storage, SQLite, etc.).
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# Ignore uploaded assets
+/public/assets
+/public/packs
+/public/packs-test
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore Ruby-related files
+*.gem
+*.rbc
+.bundle/
+vendor/bundle
+
+# Ignore database files
+/db/*.sqlite3
+/db/*.sqlite3-*
+/db/*.sqlite3-journal
+
+# Ignore credentials and secrets
+/config/master.key
+/config/credentials/*.key
+
+# (Optional) Ignore all config YAML except example files
+/config/*.yml
+!/config/*.example.yml
+
+# Ignore node modules (if using Webpacker / JS)
+/node_modules
+
+# Ignore Yarn/NPM logs
+yarn-debug.log*
+yarn-error.log*
+npm-debug.log*
+
+# Ignore coverage reports
+/coverage
+
+# Ignore byebug history
+.byebug_history
+
+# Ignore dotenv local overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore cache
+/cache
+/tmp/cache
+
+# Ignore bootsnap cache
+/tmp/cache/bootsnap*
+
+# Ignore Spring files
+/spring/
+
+# Ignore Active Storage previews
+/storage/tmp
+
+# Keep important placeholder files
+!.keep
